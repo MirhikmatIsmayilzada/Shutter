@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../scss/index.css">
+    <title>Shutter</title>
+</head>
+
+<body>
+    <header id="header" data-aos="fade-left" data-aos-duration="1000">
+        <div class="container">
+            <div class="row">
+                <div class="logo"><a href="../../index.html">SHUTTER</a></div>
+                 <div class="menu-icon">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <nav class="nav-bar">
+                    <ul class="nav-list">
+                        <li class="nav-list-item"><a href="../../index.html">HOME</a></li>
+                        <li class="nav-list-item"><a href="#">PHOTOS</a></li>
+                        <li class="nav-list-item"><a href="./bio.html">BIO</a></li>
+                        <li class="nav-list-item"><a href="#">BLOG</a></li>
+                        <li class="nav-list-item active"><a href="./contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+                <ul class="social-icons">
+                    <li class="social-icon"><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li class="social-icon"><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li class="social-icon"><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="contact-me">
+            <div class="container">
+                <div class="row">
+                    <div class="contact-wrapper">
+                        <div class="contact-info">
+                            <h2 class="contact-title">Contact Me</h2>
+                            <p class="contact-description">Lorem ipsum dolor sit amet, consectetur
+                                <span>adipisicing</span>elit. Ipsa explicabo quasi cum, laudantium neque at veniam
+                                itaque atque <span>necessitatibus</span>temporibus!
+                                Beatae sit soluta magni neque autem, suscipit dolorem, quo alias.
+                            </p>
+                        </div>
+                        <form class="contact-form">
+                            <div class="form-name-group">
+                                <div class="name">
+                                    <label for="name">First Name</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="surname">
+                                    <label for="surname">Last Name</label>
+                                    <input type="text" id="surname" name="surname" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input id="subject" name="subject" required></input>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="10" cols="30" maxlength="500"
+                                    placeholder="Write your notes or questions here..." required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    
+    <footer id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-content">
+                    <p>Copyright ©2025 All rights reserved | This template is made with <i
+                            class="fa-solid fa-heart"></i> by <a href="https://colorlib.com/">Colorlib</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://kit.fontawesome.com/77beeaadba.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Quicksand", sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+#header {
+  float: right;
+  width: 250px;
+  height: 100vh;
+  background: #000;
+  padding: 32px;
+  text-align: right;
+  position: sticky;
+  right: 0;
+  top: 0;
+}
+#header .container .row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+#header .container .row .logo a {
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+}
+#header .container .row .menu-icon {
+  display: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+#header .container .row .nav-bar {
+  margin: 30px 0;
+}
+#header .container .row .nav-bar .nav-list .nav-list-item {
+  margin: 14px 0;
+}
+#header .container .row .nav-bar .nav-list .nav-list-item a {
+  color: #fff;
+  font-size: 13px;
+}
+#header .container .row .nav-bar .nav-list .active a {
+  color: #ef6c57;
+}
+#header .container .row .social-icons {
+  display: flex;
+}
+#header .container .row .social-icons .social-icon {
+  margin-left: 24px;
+}
+#header .container .row .social-icons .social-icon a {
+  font-size: 13px;
+  color: #fff;
+}
+
+@media (max-width: 992px) {
+  #header {
+    float: none;
+    width: 100%;
+    height: auto;
+    background: #000;
+    padding: 32px;
+    text-align: right;
+    position: sticky;
+    right: 0;
+    top: 0;
+  }
+  #header .container .row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  #header .container .row .menu-icon {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+  }
+  #header .container .row .nav-bar,
+  #header .container .row .social-icons {
+    display: none;
+  }
+}
+#hero .container .grid-wrapper {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(8, 300px);
+  gap: 20px;
+  grid-template-areas: "image-one image-one image-one image-one image-one image-one image-one image-one image-two image-two image-two image-two" "image-three image-three image-three image-four image-four image-four image-four image-four image-four image-five image-five image-five" "image-six image-six image-six image-six image-six image-six image-seven image-seven image-seven image-seven image-seven image-seven" "image-eight image-eight image-eight image-eight image-nine image-nine image-nine image-nine image-ten image-ten image-ten image-ten" "image-eleven image-eleven image-eleven image-twelve image-twelve image-twelve image-twelve image-twelve image-twelve image-thirteen image-thirteen image-thirteen" "image-fourteen image-fourteen image-fourteen image-fourteen image-fourteen image-fourteen image-fourteen image-fourteen image-fifteen image-fifteen image-fifteen image-fifteen" "image-sixteen image-sixteen image-sixteen image-sixteen image-sixteen image-sixteen image-seventeen image-seventeen image-seventeen image-seventeen image-seventeen image-seventeen" "image-eighteen image-eighteen image-eighteen image-eighteen image-nineteen image-nineteen image-nineteen image-nineteen image-nineteen image-nineteen image-nineteen image-nineteen";
+}
+#hero .container .grid-wrapper :nth-child(1) {
+  grid-area: image-one;
+}
+#hero .container .grid-wrapper :nth-child(2) {
+  grid-area: image-two;
+}
+#hero .container .grid-wrapper :nth-child(3) {
+  grid-area: image-three;
+}
+#hero .container .grid-wrapper :nth-child(4) {
+  grid-area: image-four;
+}
+#hero .container .grid-wrapper :nth-child(5) {
+  grid-area: image-five;
+}
+#hero .container .grid-wrapper :nth-child(6) {
+  grid-area: image-six;
+}
+#hero .container .grid-wrapper :nth-child(7) {
+  grid-area: image-seven;
+}
+#hero .container .grid-wrapper :nth-child(8) {
+  grid-area: image-eight;
+}
+#hero .container .grid-wrapper :nth-child(9) {
+  grid-area: image-nine;
+}
+#hero .container .grid-wrapper :nth-child(10) {
+  grid-area: image-ten;
+}
+#hero .container .grid-wrapper :nth-child(11) {
+  grid-area: image-eleven;
+}
+#hero .container .grid-wrapper :nth-child(12) {
+  grid-area: image-twelve;
+}
+#hero .container .grid-wrapper :nth-child(13) {
+  grid-area: image-thirteen;
+}
+#hero .container .grid-wrapper :nth-child(14) {
+  grid-area: image-fourteen;
+}
+#hero .container .grid-wrapper :nth-child(15) {
+  grid-area: image-fifteen;
+}
+#hero .container .grid-wrapper :nth-child(16) {
+  grid-area: image-sixteen;
+}
+#hero .container .grid-wrapper :nth-child(17) {
+  grid-area: image-seventeen;
+}
+#hero .container .grid-wrapper :nth-child(18) {
+  grid-area: image-eighteen;
+}
+#hero .container .grid-wrapper :nth-child(19) {
+  grid-area: image-nineteen;
+}
+
+#contact-me .container .row {
+  justify-content: center;
+}
+#contact-me .container .row .contact-wrapper {
+  width: 50%;
+}
+#contact-me .container .row .contact-wrapper .contact-info .contact-title {
+  font-size: 32px;
+  font-weight: 500;
+  margin: 20px 0;
+}
+#contact-me .container .row .contact-wrapper .contact-info .contact-description {
+  font-size: 16px;
+  color: gray;
+  margin: 30px 0;
+}
+#contact-me .container .row .contact-wrapper .contact-info .contact-description span {
+  color: #ef6c57;
+}
+#contact-me .container .row .contact-wrapper .contact-info .contact-description::-moz-selection {
+  color: #fff;
+}
+#contact-me .container .row .contact-wrapper .contact-info .contact-description::selection {
+  color: #fff;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group {
+  display: flex;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .name {
+  margin-right: 20px;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .name,
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .surname {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .name label,
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .surname label {
+  margin: 16px 0;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .name input,
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .surname input {
+  border: none;
+  border-bottom: 2px solid gray;
+  border-radius: 0;
+  background: none;
+  color: #fff;
+  padding: 10px 0;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .name input:focus,
+#contact-me .container .row .contact-wrapper .contact-form .form-name-group .surname input:focus {
+  outline: none;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-group label {
+  margin: 16px 0;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-group input,
+#contact-me .container .row .contact-wrapper .contact-form .form-group textarea {
+  border: none;
+  border-bottom: 2px solid gray;
+  border-radius: 0;
+  background: none;
+  color: #fff;
+  padding: 10px 0;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-group input:focus,
+#contact-me .container .row .contact-wrapper .contact-form .form-group textarea:focus {
+  outline: none;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-group input::-moz-placeholder, #contact-me .container .row .contact-wrapper .contact-form .form-group textarea::-moz-placeholder {
+  font-size: 16px;
+}
+#contact-me .container .row .contact-wrapper .contact-form .form-group input::placeholder,
+#contact-me .container .row .contact-wrapper .contact-form .form-group textarea::placeholder {
+  font-size: 16px;
+}
+#contact-me .container .row .contact-wrapper .contact-form button {
+  cursor: pointer;
+  padding: 15px 30px;
+  margin-top: 40px;
+  font-size: 12px;
+  border: none;
+  border-radius: 25px;
+  transition: all 0.5 ease-in-out;
+  background-color: #ef6c57;
+  color: #fff;
+}
+#contact-me .container .row .contact-wrapper .contact-form button:active, #contact-me .container .row .contact-wrapper .contact-form button:focus {
+  outline: none;
+}
+#contact-me .container .row .contact-wrapper .contact-form button:hover {
+  background-color: rgb(253, 79, 53);
+}
+
+#footer {
+  height: 160px;
+}
+#footer .container {
+  height: 100%;
+}
+#footer .container .row {
+  width: 80%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+#footer .container .row .footer-content p {
+  color: gray;
+}
+#footer .container .row .footer-content p a {
+  color: #ef6c57;
+}/*# sourceMappingURL=index.css.map */

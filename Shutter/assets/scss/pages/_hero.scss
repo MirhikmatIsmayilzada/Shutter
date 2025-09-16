@@ -1,0 +1,77 @@
+#hero {
+  .container {
+    .grid-wrapper {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-template-rows: repeat(8, 300px);
+      gap: 20px;
+      grid-template-areas:
+        "image-one image-one image-one image-one image-one image-one image-one image-one image-two image-two image-two image-two"
+        "image-three image-three image-three image-four image-four image-four image-four image-four image-four image-five image-five image-five"
+        "image-six image-six image-six image-six image-six image-six image-seven image-seven image-seven image-seven image-seven image-seven"
+        "image-eight image-eight image-eight image-eight image-nine image-nine image-nine image-nine image-ten image-ten image-ten image-ten"
+        "image-eleven image-eleven image-eleven image-twelve image-twelve image-twelve image-twelve image-twelve image-twelve image-thirteen image-thirteen image-thirteen"
+        "image-fourteen image-fourteen image-fourteen image-fourteen image-fourteen image-fourteen image-fourteen image-fourteen image-fifteen image-fifteen image-fifteen image-fifteen"
+        "image-sixteen image-sixteen image-sixteen image-sixteen image-sixteen image-sixteen image-seventeen image-seventeen image-seventeen image-seventeen image-seventeen image-seventeen"
+        "image-eighteen image-eighteen image-eighteen image-eighteen image-nineteen image-nineteen image-nineteen image-nineteen image-nineteen image-nineteen image-nineteen image-nineteen";
+
+      & :nth-child(1) {
+        grid-area: image-one;
+      }
+      & :nth-child(2) {
+        grid-area: image-two;
+      }
+      & :nth-child(3) {
+        grid-area: image-three;
+      }
+      & :nth-child(4) {
+        grid-area: image-four;
+      }
+      & :nth-child(5) {
+        grid-area: image-five;
+      }
+      & :nth-child(6) {
+        grid-area: image-six;
+      }
+      & :nth-child(7) {
+        grid-area: image-seven;
+      }
+      & :nth-child(8) {
+        grid-area: image-eight;
+      }
+      & :nth-child(9) {
+        grid-area: image-nine;
+      }
+      & :nth-child(10) {
+        grid-area: image-ten;
+      }
+      & :nth-child(11) {
+        grid-area: image-eleven;
+      }
+      & :nth-child(12) {
+        grid-area: image-twelve;
+      }
+      & :nth-child(13) {
+        grid-area: image-thirteen;
+      }
+      & :nth-child(14) {
+        grid-area: image-fourteen;
+      }
+      & :nth-child(15) {
+        grid-area: image-fifteen;
+      }
+      & :nth-child(16) {
+        grid-area: image-sixteen;
+      }
+      & :nth-child(17) {
+        grid-area: image-seventeen;
+      }
+      & :nth-child(18) {
+        grid-area: image-eighteen;
+      }
+      & :nth-child(19) {
+        grid-area: image-nineteen;
+      }
+    }
+  }
+}
